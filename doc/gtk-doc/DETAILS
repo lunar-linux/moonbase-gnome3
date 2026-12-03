@@ -1,11 +1,11 @@
           MODULE=gtk-doc
-         VERSION=1.37.0
+         VERSION=1.37.1
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$GNOME_URL/sources/$MODULE/${VERSION%.*}
-      SOURCE_VFY=sha256:2facfb530ddcd20c03ed4758ef934e832626c393e2cacd23fc1249b7ed0e4246
+      SOURCE_VFY=sha256:2dfab35ba4568b979590af2a7694714ed964bffff0ae0e22a1b64e8d73ddbae0
         WEB_SITE=http://www.gtk.org/gtk-doc
          ENTERED=20020716
-         UPDATED=20260926
+         UPDATED=20261203
            SHORT="Tools for authors of the GTK+ reference documentation"
 
 cat << EOF
