@@ -12,6 +12,7 @@ depends json-glib
 depends Vulkan-Loader
 depends gobject-introspection
 depends gst-plugins-bad
+depends shaderc
 
 optional_depends cups \
                  "-Dprint-cups=enabled" \
