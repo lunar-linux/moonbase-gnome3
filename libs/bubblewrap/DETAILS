@@ -1,11 +1,11 @@
     MODULE=bubblewrap
-   VERSION=0.11.2
+   VERSION=0.13.1
     SOURCE=$MODULE-$VERSION.tar.xz
 SOURCE_URL=https://github.com/projectatomic/bubblewrap/releases/download/v$VERSION/
-SOURCE_VFY=sha256:69abc30005d2186baf7737feacd8da35633b93cf5af38838ecff17c5f8e924f6
+SOURCE_VFY=sha256:0e85c8702248b8dd64144f594147553650cdd0e4c951690345faace79c217c4d
   WEB_SITE=https://github.com/projectatomic/bubblewrap/
    ENTERED=20190910
-   UPDATED=20260425
+   UPDATED=20261209
      SHORT="Unprivileged sandboxing tool"
 
 cat << EOF
