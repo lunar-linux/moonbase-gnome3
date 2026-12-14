@@ -1,5 +1,4 @@
 depends libXdamage
-depends at-spi2-core
 depends pango
 depends gdk-pixbuf
 depends glib-2
@@ -19,10 +18,6 @@ optional_depends cups \
                  "-Dprint-cups=disabled" \
                  "enable CUPS as print backend"
 
-if module_installed cups; then
-   depends colord
-fi
-
 optional_depends %X \
                  "-Dx11-backend=true" \
                  "-Dx11-backend=false" \
@@ -34,6 +29,12 @@ optional_depends wayland-protocols \
                  "for the waylany backend" \
                  "y"
 
-if [ "`get_module_config FFMPEG`" = "y" ]; then
-depends ffmpeg
-fi
+optional_depends gstreamer \
+                 "-Dmedia-gstreamer=enabled" \
+                 "-Dmedia-gstreamer=disabled" \
+                 "for WebM (VP8 and VP9) support, ${PROBLEM_COLOR}Best to say no if not already installed${DEFAULT_COLOR}"
+
+optional_depends colord \
+                 "-Dcolord=enabled" \
+                 "-Dcolord=disabled"\
+                 "for cups support, cups doens't acutally depends on this"
