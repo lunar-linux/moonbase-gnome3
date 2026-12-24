@@ -1,13 +1,13 @@
           MODULE=libgsf
-         VERSION=1.14.61
+         VERSION=1.14.62
         UVERSION=${VERSION//./_}
           SOURCE=$MODULE-$VERSION.tar.bz2
  SOURCE_URL_FULL=https://gitlab.gnome.org/GNOME/libgsf/-/archive/LIBGSF_$UVERSION/libgsf-LIBGSF_$UVERSION.tar.bz2
-      SOURCE_VFY=sha256:6cd81a744eb6f2c19291d448a70fc492f1c19f52e6e80cbef682cd4342ecadbb
+      SOURCE_VFY=sha256:9c3895416f2eecfc3ed0ba1a5666e96acac8f49a21158bee3682745c69a0d5e9
 SOURCE_DIRECTORY=$BUILD_DIRECTORY/$MODULE-LIBGSF_$UVERSION
         WEB_SITE=https://gitlab.gnome.org/GNOME/libgsf/
          ENTERED=20021118
-         UPDATED=20261127
+         UPDATED=20261224
            SHORT="Provides an API to access OLE2 streams"
 
 cat << EOF
