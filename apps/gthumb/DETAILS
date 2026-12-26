@@ -2,7 +2,7 @@
          VERSION=3.11.1
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$GNOME_URL/sources/$MODULE/${VERSION%.*}
-      SOURCE_VFY=7ecc1fcc7fc6f09b509046df109fce257d0c72cf0904abad90f6214b8d99ceeb
+      SOURCE_VFY=sha256:7ecc1fcc7fc6f09b509046df109fce257d0c72cf0904abad90f6214b8d99ceeb
         WEB_SITE=http://gthumb.sourceforge.net
          ENTERED=20021002
          UPDATED=20201213
