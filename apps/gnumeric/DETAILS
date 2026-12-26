@@ -1,8 +1,8 @@
           MODULE=gnumeric
-         VERSION=1.12.62
+         VERSION=1.12.63
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$GNOME_URL/sources/$MODULE/${VERSION%.*}
-      SOURCE_VFY=sha256:89331121321b9bad72d37af5a6d13a0a636f0fbb0880f0ea1f2cf8b7ab9ae631
+      SOURCE_VFY=sha256:235dd9961635f9f8d378cfbf53cf63c28090639cf5b6aa9e06fd52a6def1eeb4
         WEB_SITE=http://www.gnumeric.org
          ENTERED=20021224
          UPDATED=20260924
