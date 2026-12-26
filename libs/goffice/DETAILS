@@ -1,11 +1,11 @@
           MODULE=goffice
-         VERSION=0.10.62
+         VERSION=0.10.63
           SOURCE=$MODULE-$VERSION.tar.xz
       SOURCE_URL=$GNOME_URL/sources/$MODULE/${VERSION%.*}
-      SOURCE_VFY=sha256:500eaff50628faa75adb3cd560236a4db498d9e7c52c036b78fa9a57f21805b3
+      SOURCE_VFY=sha256:ccadf51f861084571c2d3507a0d0ece45a399bfeae4a6cad8201ee1c0ebf2cce
         WEB_SITE=https://www.gnome.org
          ENTERED=20071104
-         UPDATED=20260924
+         UPDATED=20261226
            SHORT="A glib/gtk set of document centric objects and utilities"
 
 cat << EOF
