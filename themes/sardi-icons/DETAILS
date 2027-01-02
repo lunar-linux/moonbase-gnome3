@@ -1,13 +1,14 @@
-          MODULE=sardi-icons
-         VERSION=20.5-3
-          SOURCE=$MODULE-$VERSION.tar.gz
-      SOURCE_URL=http://downloads.sourceforge.net/project/sardi/
-      SOURCE_VFY=shas256:3240d48e44dcd2b0757933b9710a4ae5c5c9bd9fa28bcd86a4f4bd9d3ab814fa
-        WEB_SITE=http://sourceforge.net/projects/sardi/
-         ENTERED=20190326
-         UPDATED=20200530
-           SHORT="An icon collection for any linux distro"
+    MODULE=sardi-icons
+   VERSION=20.5-3
+    SOURCE=$MODULE-$VERSION.tar.gz
+SOURCE_URL=http://downloads.sourceforge.net/project/sardi/
+SOURCE_VFY=sha256:3240d48e44dcd2b0757933b9710a4ae5c5c9bd9fa28bcd86a4f4bd9d3ab814fa
+  WEB_SITE=http://sourceforge.net/projects/sardi/
+   ENTERED=20190326
+   UPDATED=20200530
+     SHORT="An icon collection for any linux distro"
 ARCHIVE=off
+
 cat << EOF
 Sardi is an icon collection for any linux distro with 6 different circular
 icons and 10 different kind of folders.

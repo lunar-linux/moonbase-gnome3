@@ -1,3 +1,4 @@
+depends desktop-file-utils
 depends gtk+-3
 depends vala
 
